@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <div class="form-wrapper">
+        <div class="form-container glass-effect">
+            <div class="form-header">
+                <h1>Welcome</h1>
+                <p>Please enter your details below.</p>
+            </div>
+            
+            <form id="registrationForm">
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                </div>
+                
+                <div class="input-group">
+                    <label for="className">Class</label>
+                    <input type="text" id="className" name="className" required placeholder="e.g. CS101">
+                </div>
+                
+                <div class="input-group">
+                    <label for="department">Department</label>
+                    <input type="text" id="department" name="department" required placeholder="Computer Science">
+                </div>
+                
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <span>Submit Details</span>
+                </button>
+            </form>
+            
+            <div id="statusMessage" class="status-message hidden">
+                Success! Your information has been recorded.
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
